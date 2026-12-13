@@ -4,7 +4,7 @@ Var
    msg: caractere
 
 Inicio
-   msg <- "Olá, mundo!"
+   msg <- "OlÃ¡, mundo!"
    Escreva("Mensagem: ", msg)
 
 Fimalgoritmo

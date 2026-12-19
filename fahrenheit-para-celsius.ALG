@@ -4,9 +4,9 @@ Var
   f, c: real
 
 Inicio
-  Escreval ("Qual é a temperatura em Fahrenheit: ")
+  Escreval ("Qual Ã© a temperatura em Fahrenheit: ")
   Leia (f)
-  c <- 5 * [f – 32] / 9
-  Escreval ("A temperatura convertida é ", c,"°C")
+  c <- 5 * (f â€“ 32) / 9
+  Escreval ("A temperatura convertida Ã© ", c,"Â°C")
 
 Fimalgoritmo
